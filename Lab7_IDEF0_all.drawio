@@ -1,0 +1,323 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net" modified="2026-12-22T14:00:00.000Z" agent="Grok" version="22.0.0" type="device">
+  <diagram id="A0" name="A-0 Контекст">
+    <mxGraphModel dx="1000" dy="600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1100" pageHeight="600" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="a0" value="Видати кредит&amp;#xa;клієнту&#xa;&lt;font style=&quot;font-size:10px&quot;&gt;A0&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="400" y="250" width="280" height="120" as="geometry" />
+        </mxCell>
+        <mxCell id="e_in" value="Заявка клієнта, документи" style="endArrow=classic;html=1;strokeColor=#6c8ebf;fontSize=10;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="80" y="310" as="sourcePoint" />
+            <mxPoint x="400" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_out" value="Кредит / відмова, договір" style="endArrow=classic;html=1;strokeColor=#6c8ebf;fontSize=10;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="680" y="310" as="sourcePoint" />
+            <mxPoint x="980" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="e_ctrl" value="" style="endArrow=classic;html=1;strokeColor=#6c8ebf;fontSize=10;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="540" y="80" as="sourcePoint" />
+            <mxPoint x="540" y="250" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l_ctrl" value="Законодавство,&amp;#xa;політика банку,&amp;#xa;скорингові правила" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontColor=#1a5276;" vertex="1" parent="1">
+          <mxGeometry x="560" y="100" width="200" height="80" as="geometry" />
+        </mxCell>
+        <mxCell id="e_mech" value="" style="endArrow=classic;html=1;strokeColor=#6c8ebf;fontSize=10;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="540" y="370" as="sourcePoint" />
+            <mxPoint x="540" y="520" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="l_mech" value="Кредитні фахівці,&amp;#xa;ІС банку, скоринг" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontColor=#1a5276;" vertex="1" parent="1">
+          <mxGeometry x="560" y="430" width="200" height="60" as="geometry" />
+        </mxCell>
+        <mxCell id="title" value="Контекстна діаграма A-0: Видати кредит клієнту" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontColor=#1a5276;" vertex="1" parent="1">
+          <mxGeometry x="250" y="20" width="600" height="30" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="A0d" name="A0 Рівень 1">
+    <mxGraphModel dx="1000" dy="600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1120" pageHeight="550" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t1" value="Декомпозиція A0 (рівень 1): Видати кредит клієнту" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontColor=#1a5276;" vertex="1" parent="1">
+          <mxGeometry x="200" y="15" width="700" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="a1" value="Прийняти та&amp;#xa;зареєструвати&amp;#xa;заявку&#xa;&lt;font style=&quot;font-size:10px&quot;&gt;A1&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="220" width="200" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="a2" value="Перевірити клієнта&amp;#xa;та провести&amp;#xa;скоринг&#xa;&lt;font style=&quot;font-size:10px&quot;&gt;A2&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="300" y="220" width="200" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="a3" value="Прийняти&amp;#xa;кредитне&amp;#xa;рішення&#xa;&lt;font style=&quot;font-size:10px&quot;&gt;A3&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="560" y="220" width="200" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="a4" value="Оформити&amp;#xa;та видати&amp;#xa;кредит&#xa;&lt;font style=&quot;font-size:10px&quot;&gt;A4&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="820" y="220" width="200" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="e12" value="Зареєстрована заявка" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#6c8ebf;fontSize=10;endArrow=classic;" edge="1" parent="1" source="a1" target="a2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e23" value="Результат перевірки" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#6c8ebf;fontSize=10;endArrow=classic;" edge="1" parent="1" source="a2" target="a3">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e34" value="Рішення (схв./відм.)" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#6c8ebf;fontSize=10;endArrow=classic;" edge="1" parent="1" source="a3" target="a4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ein" value="Заявка, документи" style="endArrow=classic;html=1;strokeColor=#6c8ebf;fontSize=10;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="5" y="275" as="sourcePoint" />
+            <mxPoint x="40" y="275" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eout" value="Договір / відмова" style="endArrow=classic;html=1;strokeColor=#6c8ebf;fontSize=10;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1020" y="275" as="sourcePoint" />
+            <mxPoint x="1080" y="275" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c0" value="" style="endArrow=classic;html=1;strokeColor=#6c8ebf;fontSize=10;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="140" y="80" as="sourcePoint" />
+            <mxPoint x="140" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c1" value="" style="endArrow=classic;html=1;strokeColor=#6c8ebf;fontSize=10;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="80" as="sourcePoint" />
+            <mxPoint x="400" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c2" value="" style="endArrow=classic;html=1;strokeColor=#6c8ebf;fontSize=10;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="660" y="80" as="sourcePoint" />
+            <mxPoint x="660" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c3" value="" style="endArrow=classic;html=1;strokeColor=#6c8ebf;fontSize=10;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="920" y="80" as="sourcePoint" />
+            <mxPoint x="920" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lc" value="Політика банку, НБУ, регламенти, скорингові моделі" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontColor=#1a5276;" vertex="1" parent="1">
+          <mxGeometry x="250" y="50" width="550" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="m0" value="" style="endArrow=classic;html=1;strokeColor=#6c8ebf;fontSize=10;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="140" y="330" as="sourcePoint" />
+            <mxPoint x="140" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m1" value="" style="endArrow=classic;html=1;strokeColor=#6c8ebf;fontSize=10;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="400" y="330" as="sourcePoint" />
+            <mxPoint x="400" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m2" value="" style="endArrow=classic;html=1;strokeColor=#6c8ebf;fontSize=10;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="660" y="330" as="sourcePoint" />
+            <mxPoint x="660" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m3" value="" style="endArrow=classic;html=1;strokeColor=#6c8ebf;fontSize=10;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="920" y="330" as="sourcePoint" />
+            <mxPoint x="920" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lm" value="Менеджер, аналітик, скорингова ІС, АБС банку, юрист" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontColor=#1a5276;" vertex="1" parent="1">
+          <mxGeometry x="250" y="460" width="550" height="25" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="A2d" name="A2 Рівень 2">
+    <mxGraphModel dx="1000" dy="600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1120" pageHeight="550" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t2" value="Декомпозиція A2 (рівень 2): Перевірити клієнта та провести скоринг" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontColor=#1a5276;" vertex="1" parent="1">
+          <mxGeometry x="150" y="15" width="750" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="a21" value="Перевірити&amp;#xa;документи&amp;#xa;особи&#xa;&lt;font style=&quot;font-size:10px&quot;&gt;A21&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="40" y="220" width="190" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="a22" value="Перевірити&amp;#xa;кредитну&amp;#xa;історію&#xa;&lt;font style=&quot;font-size:10px&quot;&gt;A22&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="300" y="220" width="190" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="a23" value="Оцінити&amp;#xa;плато-&amp;#xa;спроможність&#xa;&lt;font style=&quot;font-size:10px&quot;&gt;A23&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="560" y="220" width="190" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="a24" value="Сформувати&amp;#xa;скоринговий&amp;#xa;бал&#xa;&lt;font style=&quot;font-size:10px&quot;&gt;A24&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="820" y="220" width="190" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="e2122" value="Дані клієнта" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#6c8ebf;fontSize=10;endArrow=classic;" edge="1" parent="1" source="a21" target="a22">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2223" value="КІ + довідки" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#6c8ebf;fontSize=10;endArrow=classic;" edge="1" parent="1" source="a22" target="a23">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e2324" value="Оцінка доходів" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#6c8ebf;fontSize=10;endArrow=classic;" edge="1" parent="1" source="a23" target="a24">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ein2" value="Заявка" style="endArrow=classic;html=1;strokeColor=#6c8ebf;fontSize=10;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="5" y="275" as="sourcePoint" />
+            <mxPoint x="40" y="275" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eout2" value="Скоринговий звіт" style="endArrow=classic;html=1;strokeColor=#6c8ebf;fontSize=10;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="1010" y="275" as="sourcePoint" />
+            <mxPoint x="1080" y="275" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c20" value="" style="endArrow=classic;html=1;strokeColor=#6c8ebf;fontSize=10;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="135" y="80" as="sourcePoint" />
+            <mxPoint x="135" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c21" value="" style="endArrow=classic;html=1;strokeColor=#6c8ebf;fontSize=10;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="395" y="80" as="sourcePoint" />
+            <mxPoint x="395" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c22" value="" style="endArrow=classic;html=1;strokeColor=#6c8ebf;fontSize=10;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="655" y="80" as="sourcePoint" />
+            <mxPoint x="655" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c23" value="" style="endArrow=classic;html=1;strokeColor=#6c8ebf;fontSize=10;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="915" y="80" as="sourcePoint" />
+            <mxPoint x="915" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lc2" value="Регламенти KYC/AML, бюро кредитних історій, скорингові правила" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontColor=#1a5276;" vertex="1" parent="1">
+          <mxGeometry x="200" y="50" width="650" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="m20" value="" style="endArrow=classic;html=1;strokeColor=#6c8ebf;fontSize=10;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="135" y="330" as="sourcePoint" />
+            <mxPoint x="135" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m21" value="" style="endArrow=classic;html=1;strokeColor=#6c8ebf;fontSize=10;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="395" y="330" as="sourcePoint" />
+            <mxPoint x="395" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m22" value="" style="endArrow=classic;html=1;strokeColor=#6c8ebf;fontSize=10;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="655" y="330" as="sourcePoint" />
+            <mxPoint x="655" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m23" value="" style="endArrow=classic;html=1;strokeColor=#6c8ebf;fontSize=10;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="915" y="330" as="sourcePoint" />
+            <mxPoint x="915" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lm2" value="Аналітик, БКІ, скорингова система, АБС" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontColor=#1a5276;" vertex="1" parent="1">
+          <mxGeometry x="250" y="460" width="550" height="25" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+  <diagram id="A23d" name="A23 Рівень 3">
+    <mxGraphModel dx="1000" dy="600" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1060" pageHeight="550" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="t3" value="Декомпозиція A23 (рівень 3): Оцінити платоспроможність" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontColor=#1a5276;" vertex="1" parent="1">
+          <mxGeometry x="150" y="15" width="700" height="30" as="geometry" />
+        </mxCell>
+        <mxCell id="a231" value="Зібрати дані&amp;#xa;про доходи&amp;#xa;та витрати&#xa;&lt;font style=&quot;font-size:10px&quot;&gt;A231&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="80" y="220" width="220" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="a232" value="Розрахувати&amp;#xa;боргове&amp;#xa;навантаження&#xa;&lt;font style=&quot;font-size:10px&quot;&gt;A232&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="400" y="220" width="220" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="a233" value="Порівняти&amp;#xa;з нормативами&amp;#xa;банку&#xa;&lt;font style=&quot;font-size:10px&quot;&gt;A233&lt;/font&gt;" style="rounded=1;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;fontStyle=1;fontSize=12;align=center;verticalAlign=middle;" vertex="1" parent="1">
+          <mxGeometry x="720" y="220" width="220" height="110" as="geometry" />
+        </mxCell>
+        <mxCell id="e31" value="Довідки, виписки" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#6c8ebf;fontSize=10;endArrow=classic;" edge="1" parent="1" source="a231" target="a232">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="e32" value="DTI / платіж" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;strokeColor=#6c8ebf;fontSize=10;endArrow=classic;" edge="1" parent="1" source="a232" target="a233">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="ein3" value="Дані клієнта" style="endArrow=classic;html=1;strokeColor=#6c8ebf;fontSize=10;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="10" y="275" as="sourcePoint" />
+            <mxPoint x="80" y="275" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="eout3" value="Висновок про платоспр." style="endArrow=classic;html=1;strokeColor=#6c8ebf;fontSize=10;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="940" y="275" as="sourcePoint" />
+            <mxPoint x="1020" y="275" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c30" value="" style="endArrow=classic;html=1;strokeColor=#6c8ebf;fontSize=10;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="190" y="90" as="sourcePoint" />
+            <mxPoint x="190" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c31" value="" style="endArrow=classic;html=1;strokeColor=#6c8ebf;fontSize=10;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="510" y="90" as="sourcePoint" />
+            <mxPoint x="510" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="c32" value="" style="endArrow=classic;html=1;strokeColor=#6c8ebf;fontSize=10;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="830" y="90" as="sourcePoint" />
+            <mxPoint x="830" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lc3" value="Нормативи НБУ / внутрішня політика банку" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontColor=#1a5276;" vertex="1" parent="1">
+          <mxGeometry x="250" y="55" width="500" height="25" as="geometry" />
+        </mxCell>
+        <mxCell id="m30" value="" style="endArrow=classic;html=1;strokeColor=#6c8ebf;fontSize=10;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="190" y="330" as="sourcePoint" />
+            <mxPoint x="190" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m31" value="" style="endArrow=classic;html=1;strokeColor=#6c8ebf;fontSize=10;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="510" y="330" as="sourcePoint" />
+            <mxPoint x="510" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="m32" value="" style="endArrow=classic;html=1;strokeColor=#6c8ebf;fontSize=10;" edge="1" parent="1">
+          <mxGeometry width="50" height="50" relative="1" as="geometry">
+            <mxPoint x="830" y="330" as="sourcePoint" />
+            <mxPoint x="830" y="450" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="lm3" value="Кредитний аналітик, калькулятор ІС" style="text;html=1;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;whiteSpace=wrap;rounded=0;fontSize=10;fontColor=#1a5276;" vertex="1" parent="1">
+          <mxGeometry x="280" y="460" width="450" height="25" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
